@@ -52,7 +52,8 @@ export const AXES: Axis[] = ["weapons", "echoes", "mainstats", "sequences", "ref
  *  doesn't; a trailing `_sNrN` is what everyone else gets (S0R1 without one). Rovers and 4* are
  *  S6 on standard/4* weapons throughout. */
 export const TEAM_COSTS = ["s0r0", "s0r1mdps", "s0r1",
-  "s2r1mdps", "s3r1mdps", "s3r1mdps_s0r0", "s6r1mdps", "s6r1mdps_s2r1", "s6r5mdps", "s6r5"] as const;
+  "s2r1mdps", "s3r1mdps", "s3r1mdps_s0r0", "s6r1mdps", "s6r1mdps_s0r0",
+  "s6r1mdps_s2r1", "s6r5mdps", "s6r5"] as const;
 export type TeamCost = typeof TEAM_COSTS[number];
 
 export interface Filters {

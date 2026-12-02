@@ -18,6 +18,8 @@ const COST_HELP = [
     + "best DPR increase — never a support. Everyone else stays S0 on their own signature at R1.",
   "s3r1 mdps +s0r0 supports - One main DPS per team runs S3, whichever gives the best DPR increase — never a support. "
     + "Everyone else stays S0 on a best available standard or 4* weapon.",
+  "s6r1 mdps +s0r0 supports - One main DPS per team runs S6 with their signature at R1, whichever gives the best DPR "
+    + "increase — never a support. Everyone else stays S0 on a best available standard or 4* weapon.",
   "s6r1 mdps +s2r1 supports - As above at S6, with everyone else at S2 on their own signature at R1.",
   "s6r5 mdps +s0r1 supports - One main DPS per team is S6 with their signature at R5, whichever gives the best DPR "
     + "increase — never a support. Everyone else stays S0 on their own signature at R1.",
@@ -28,6 +30,7 @@ const COST_LABEL: [TeamCost, string][] = [
   ["s0r0", "s0r0 all"], ["s0r1mdps", "s0r1 mdps +r0 supports"], ["s0r1", "s0r1 all"],
   ["s2r1mdps", "s2r1 mdps +r1 supports"], ["s3r1mdps", "s3r1 mdps +r1 supports"],
   ["s3r1mdps_s0r0", "s3r1 mdps +s0r0 supports"], ["s6r1mdps", "s6r1 mdps +r1 supports"],
+  ["s6r1mdps_s0r0", "s6r1 mdps +s0r0 supports"],
   ["s6r1mdps_s2r1", "s6r1 mdps +s2r1 supports"], ["s6r5mdps", "s6r5 mdps +s0r1 supports"], ["s6r5", "s6r5 all"],
 ];
 
